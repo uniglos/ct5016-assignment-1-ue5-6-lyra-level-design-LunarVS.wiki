@@ -21,10 +21,24 @@ Small corridors
 Here is a top down view of the level
 <img width="698" height="408" alt="image" src="https://github.com/user-attachments/assets/2a2f2748-b1cb-4e08-80d0-5dd7146541fd" />
 
-Coming to the second playtest i had a strange lighting bug caused by the roof of my level, this caused the entire map to become foggy
-<img width="1043" height="550" alt="image" src="https://github.com/user-attachments/assets/12217aed-e1ba-4bcc-bbe1-001268a7ba85" />
+Coming to the second playtest i had a strange lighting bug caused by the roof of my level, this caused the entire map to become foggy, this screenshot also shows off the dropdown.
+<img width="1113" height="602" alt="image" src="https://github.com/user-attachments/assets/26005b6c-610d-47f8-a7b4-878356a1b30e" />
 However as you can see i expanded the room given in the corridors and added proper cover to them, this caused the map to feel less cramped, the idea behind the boxes in an in world sense is that they will be abandoned cargo crates.
 <img width="1114" height="606" alt="image" src="https://github.com/user-attachments/assets/c3823153-af9f-40eb-9ac5-d70afbb53a41" />
+The dropdown had an issue with camping in an annoying spot however. This was found out during the playtest.
+<img width="1124" height="598" alt="image" src="https://github.com/user-attachments/assets/adfce27c-69ef-485b-b2fb-c26b0fa9f175" />
+
+
+Playtest feedback
+Overall the playtest was an outstanding result as nearly everyone enjoyed the level.
+<img width="561" height="302" alt="image" src="https://github.com/user-attachments/assets/fab2d1b2-7cfd-4a3f-9b5f-e4aa09a85ebd" />
+This was when i found out that people really enjoyed having the fog in the level, thus i decided as it kept in theme with the abandoned warehouse that the environment would stay foggy, ontop of that people enjoyed the amount of cover.
+<img width="583" height="501" alt="image" src="https://github.com/user-attachments/assets/67e08a5c-36cf-4a33-af1c-da3e16bc3941" />
+The biggest criticism of the map was how hard it was to navigate, this was one of my fears of building an indoor level however i had an idea to fix it just in case.
+<img width="697" height="491" alt="image" src="https://github.com/user-attachments/assets/a0dcd7f2-8018-41a8-a796-4ec750a1dcde" />
+<img width="730" height="340" alt="image" src="https://github.com/user-attachments/assets/302782cd-fc41-4839-8fee-135fa0d749ac" />
+
+Overall there was a clear sense of where i needed to bring the level next.
 
 
 
