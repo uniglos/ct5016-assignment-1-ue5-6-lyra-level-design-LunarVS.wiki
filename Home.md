@@ -47,6 +47,17 @@ To help players navigate i decided to add a white line going to every point on t
 I also added health packs around the map as i had personally realised the time to kill was too low and there was none around the map.
 <img width="591" height="545" alt="image" src="https://github.com/user-attachments/assets/0e934057-c860-46ba-b368-f3e0562eeccc" />
 
+References:
+For the moodboard i used images sourced from a variety of authors that can be found below.
+Alexandre Delpeyroux. (2025). Warehouse - Level Design. [online] Available at: https://alexandredelpeyroux.artstation.com/projects/nYYlRK [Accessed 11 Dec. 2025].
 
+‌Jonty Schmidt (2019). Industrial Buildings Speed Level Design in Unity. [online] YouTube. Available at: https://www.youtube.com/watch?v=dj-O_gE6X5Q [Accessed 11 Dec. 2025].
 
+‌gamedesign. (2016). WAREHOUSE GUNFIGHT OVERVIEW | gamedesign. [online] Available at: https://datuyoga.wixsite.com/gamedesign/warehousegunfight-overview [Accessed 11 Dec. 2025].
+
+‌GameDev.tv (2023). Warehouse Wreckage Level Design by Pentagear. [online] GameDev.tv. Available at: https://community.gamedev.tv/t/warehouse-wreckage-level-design-by-pentagear/220263 [Accessed 11 Dec. 2025].
+
+‌Ricardo Cienfuegos. (2025). Warehouse - Level Design - Worldbuilding. [online] Available at: https://rhcienfuegos.com/projects/vbrG8A [Accessed 11 Dec. 2025].
+
+‌
 
