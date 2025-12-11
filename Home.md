@@ -40,6 +40,12 @@ The biggest criticism of the map was how hard it was to navigate, this was one o
 
 Overall there was a clear sense of where i needed to bring the level next.
 
+To combat the ledge camping on the middle site i decided i would add an anti camp ledge and lower the roof
+<img width="655" height="481" alt="image" src="https://github.com/user-attachments/assets/cb88a945-42ff-4988-892c-fd4e5ec6b43b" />
+To help players navigate i decided to add a white line going to every point on the map, this would be used to help navigate the player to objectives, the floor has also changed to the checker block to keep consistency around the map.
+<img width="924" height="573" alt="image" src="https://github.com/user-attachments/assets/1d70a198-0188-4767-bf8d-075bbe88a088" />
+I also added health packs around the map as i had personally realised the time to kill was too low and there was none around the map.
+<img width="591" height="545" alt="image" src="https://github.com/user-attachments/assets/0e934057-c860-46ba-b368-f3e0562eeccc" />
 
 
 
